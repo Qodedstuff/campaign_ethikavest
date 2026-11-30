@@ -1,0 +1,7 @@
+{
+  "name": "ethikavest-campaign-hub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Campaign Hub: email and SMS campaigns for multiple client workspaces",
+  "engines": { "node": "20.x" }
+}
